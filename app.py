@@ -3,7 +3,7 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 model = joblib.load("model.joblib")
-THRESHOLD = 0.40
+THRESHOLD = 0.25
 
 UI_HTML = """
 <!doctype html>
